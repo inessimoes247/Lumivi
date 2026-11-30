@@ -1,0 +1,6 @@
+cd lumivi
+mkdir cad docs
+touch cad/.gitkeep docs/.gitkeep
+git add .
+git commit -m "Estrutura inicial: /cad e /docs"
+git push
